@@ -1,0 +1,822 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="Giallo Heladería Gourmet en San Bernardo. Descubrí helados artesanales, sabores únicos y una experiencia diferente en la Costa Atlántica.">
+
+    <meta
+        name="keywords"
+        content="Giallo, Heladería Gourmet, heladería San Bernardo, helados artesanales, helados gourmet, sabores de helado">
+
+    <meta name="author" content="Giallo Heladería Gourmet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/style.css">
+
+    <title>Giallo Heladería Gourmet | San Bernardo</title>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+<header class="header">
+
+    <div class="header__contenedor">
+
+        <a
+            class="header__marca"
+            href="./index.html"
+            aria-label="Ir al inicio de Giallo Heladería Gourmet">
+
+            <img
+                class="header__logo"
+                src="./images/logo-giallo-heladeria.png"
+                alt="Giallo Heladería Gourmet">
+
+        </a>
+
+
+        <!-- BOTÓN MENÚ MÓVIL -->
+
+<input
+    type="checkbox"
+    id="menu-toggle"
+    class="nav__checkbox">
+
+<label
+    for="menu-toggle"
+    class="nav__toggle"
+    aria-label="Abrir menú de navegación">
+
+    <span></span>
+    <span></span>
+    <span></span>
+
+</label>
+
+
+        <!-- NAVEGACIÓN -->
+
+        <nav
+            class="nav"
+            aria-label="Navegación principal">
+
+            <ul class="nav__lista">
+
+                <li>
+                    <a
+                        class="nav__link nav__link--activo"
+                        href="./index.html">
+                        Inicio
+                    </a>
+                </li>
+
+                <li>
+                    <a
+                        class="nav__link"
+                        href="./pages/sabores.html">
+                        Sabores
+                    </a>
+                </li>
+
+                <li>
+                    <a
+                        class="nav__link"
+                        href="./pages/promociones.html">
+                        Promociones
+                    </a>
+                </li>
+
+                <li>
+                    <a
+                        class="nav__link"
+                        href="./pages/nosotros.html">
+                        Nosotros
+                    </a>
+                </li>
+
+                <li>
+                    <a
+                        class="nav__link"
+                        href="./pages/contacto.html">
+                        Contacto
+                    </a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+
+        <a
+            class="nav__boton"
+            href="./pages/contacto.html">
+
+            Pedí ahora
+
+        </a>
+
+    </div>
+
+</header>
+
+
+    <!-- CONTENIDO PRINCIPAL -->
+
+    <main>
+
+        <!-- HERO -->
+
+<section
+    class="hero hero--home"
+    aria-labelledby="hero-titulo">
+
+    <div class="hero__contenido">
+
+        <span class="hero__etiqueta">
+            HELADERÍA GOURMET · SAN BERNARDO
+        </span>
+
+        <h1
+            id="hero-titulo"
+            class="hero__titulo">
+
+            El placer de
+            encontrar tu sabor.
+
+        </h1>
+
+        <p class="hero__texto">
+
+            Descubrí Giallo, una heladería gourmet
+            con una carta llena de sabores para
+            disfrutar, compartir y volver a elegir.
+
+        </p>
+
+        <div class="hero__acciones">
+
+            <a
+                class="btn btn--primario"
+                href="./pages/sabores.html">
+
+                Descubrí los sabores
+
+            </a>
+
+            <a
+                class="btn btn--secundario"
+                href="./pages/contacto.html">
+
+                Encontranos
+
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <div class="hero__imagen">
+
+        <img
+            src="./images/hero-giallo.jpg"
+            alt="Helado artesanal de Giallo Heladería Gourmet">
+
+    </div>
+
+</section>
+
+
+<!-- PRESENTACIÓN -->
+
+<section
+    class="presentacion"
+    aria-labelledby="presentacion-titulo">
+
+    <div class="presentacion__contenido">
+
+        <span class="seccion__etiqueta">
+            LA EXPERIENCIA GIALLO
+        </span>
+
+        <h2
+            id="presentacion-titulo"
+            class="seccion__titulo">
+
+            Mucho más que un helado.
+
+        </h2>
+
+        <p class="presentacion__texto">
+
+            En Giallo, cada sabor es una invitación a disfrutar.
+            Una propuesta que combina variedad, creatividad
+            y el placer de encontrar algo diferente en cada visita.
+
+        </p>
+
+        <p class="presentacion__texto">
+
+            Desde los clásicos que nunca fallan hasta sabores
+            especiales para quienes siempre buscan descubrir
+            algo nuevo.
+
+        </p>
+
+        <a
+            class="btn btn--primario"
+            href="./pages/nosotros.html">
+
+            Conocé Giallo
+
+        </a>
+
+    </div>
+
+
+    <div class="presentacion__detalle">
+
+        <span class="presentacion__numero">
+            71
+        </span>
+
+        <span class="presentacion__detalle-texto">
+            sabores para descubrir
+        </span>
+
+    </div>
+
+</section>
+
+
+ <!-- SABORES DESTACADOS -->
+
+<section
+    class="sabores-destacados"
+    aria-labelledby="sabores-destacados-titulo">
+
+    <div class="seccion__encabezado">
+
+        <span class="seccion__etiqueta">
+            NUESTRA CARTA
+        </span>
+
+        <h2
+            id="sabores-destacados-titulo"
+            class="seccion__titulo">
+
+            Algunos favoritos de Giallo
+
+        </h2>
+
+        <p class="seccion__descripcion">
+
+            Una pequeña selección de nuestra carta.
+            Y esto es solo el comienzo.
+
+        </p>
+
+    </div>
+
+
+    <div class="sabores-destacados__grid">
+
+
+        <!-- FERRERO ROCHER -->
+
+        <article class="sabor-destacado">
+
+            <div class="sabor-destacado__imagen">
+
+                <img
+                    src="./images/sabor-ferrero-rocher.jpg"
+                    alt="Helado Ferrero Rocher de Giallo">
+
+            </div>
+
+            <div class="sabor-destacado__contenido">
+
+                <span>
+                    CHOCOLATE
+                </span>
+
+                <h3>
+                    Ferrero Rocher
+                </h3>
+
+            </div>
+
+        </article>
+
+
+        <!-- CHOCOTORTA -->
+
+        <article class="sabor-destacado">
+
+            <div class="sabor-destacado__imagen">
+
+                <img
+                    src="./images/sabor-chocotorta.jpg"
+                    alt="Helado de Chocotorta de Giallo">
+
+            </div>
+
+            <div class="sabor-destacado__contenido">
+
+                <span>
+                    DULCE DE LECHE
+                </span>
+
+                <h3>
+                    Chocotorta
+                </h3>
+
+            </div>
+
+        </article>
+
+
+        <!-- PISTACCIO -->
+
+        <article class="sabor-destacado">
+
+            <div class="sabor-destacado__imagen">
+
+                <img
+                    src="./images/sabor-pistaccio.jpg"
+                    alt="Helado Pistaccio de Giallo">
+
+            </div>
+
+            <div class="sabor-destacado__contenido">
+
+                <span>
+                    ESPECIAL
+                </span>
+
+                <h3>
+                    Pistaccio
+                </h3>
+
+            </div>
+
+        </article>
+
+
+        <!-- FRUTOS ROJOS -->
+
+        <article class="sabor-destacado">
+
+            <div class="sabor-destacado__imagen">
+
+                <img
+                    src="./images/sabor-frutos-rojos.jpg"
+                    alt="Helado de frutos rojos de Giallo">
+
+            </div>
+
+            <div class="sabor-destacado__contenido">
+
+                <span>
+                    FRUTAL
+                </span>
+
+                <h3>
+                    Frutos Rojos
+                </h3>
+
+            </div>
+
+        </article>
+
+
+        <!-- AFFOGATO -->
+
+        <article class="sabor-destacado">
+
+            <div class="sabor-destacado__imagen">
+
+                <img
+                    src="./images/sabor-affogato.jpg"
+                    alt="Helado Affogato de Giallo">
+
+            </div>
+
+            <div class="sabor-destacado__contenido">
+
+                <span>
+                    ESPECIAL
+                </span>
+
+                <h3>
+                    Affogato
+                </h3>
+
+            </div>
+
+        </article>
+
+
+        <!-- TRAMONTANA -->
+
+        <article class="sabor-destacado">
+
+            <div class="sabor-destacado__imagen">
+
+                <img
+                    src="./images/sabor-tramontana.jpg"
+                    alt="Helado Tramontana de Giallo">
+
+            </div>
+
+            <div class="sabor-destacado__contenido">
+
+                <span>
+                    A LA CREMA
+                </span>
+
+                <h3>
+                    Tramontana
+                </h3>
+
+            </div>
+
+        </article>
+
+
+    </div>
+
+
+    <div class="seccion__accion">
+
+        <a
+            class="btn btn--secundario"
+            href="./pages/sabores.html">
+
+            Ver los 71 sabores
+
+        </a>
+
+    </div>
+
+</section>
+<!-- EXPERIENCIA GIALLO -->
+
+<section
+    class="experiencia"
+    aria-labelledby="experiencia-titulo">
+
+    <div class="experiencia__encabezado">
+
+        <span class="seccion__etiqueta">
+            LA EXPERIENCIA GIALLO
+        </span>
+
+        <h2
+            id="experiencia-titulo"
+            class="seccion__titulo">
+
+            Hay sabores que se prueban.
+            Y otros que se recuerdan.
+
+        </h2>
+
+        <p class="experiencia__introduccion">
+
+            Una carta pensada para descubrir nuevos favoritos,
+            reencontrarse con los clásicos y disfrutar cada visita.
+
+        </p>
+
+    </div>
+
+
+    <div class="experiencia__lista">
+
+
+        <!-- CALIDAD -->
+
+        <article class="experiencia__item">
+
+            <span class="experiencia__numero">
+                01
+            </span>
+
+            <div>
+
+                <h3>
+                    Calidad
+                </h3>
+
+                <p>
+
+                    Una propuesta cuidada en cada detalle,
+                    desde los sabores clásicos hasta nuestras
+                    opciones especiales.
+
+                </p>
+
+            </div>
+
+        </article>
+
+
+        <!-- VARIEDAD -->
+
+        <article class="experiencia__item">
+
+            <span class="experiencia__numero">
+                02
+            </span>
+
+            <div>
+
+                <h3>
+                    Variedad
+                </h3>
+
+                <p>
+
+                    Una carta amplia para que siempre
+                    encuentres algo que tengas ganas
+                    de probar.
+
+                </p>
+
+            </div>
+
+        </article>
+
+
+        <!-- EXPERIENCIA -->
+
+        <article class="experiencia__item">
+
+            <span class="experiencia__numero">
+                03
+            </span>
+
+            <div>
+
+                <h3>
+                    Experiencia
+                </h3>
+
+                <p>
+
+                    Porque salir por un helado también
+                    es compartir un momento que vale
+                    la pena recordar.
+
+                </p>
+
+            </div>
+
+        </article>
+
+
+    </div>
+
+</section>
+
+
+ <!-- PROMOCIONES DESTACADAS -->
+
+<section
+    class="promo-home"
+    aria-labelledby="promo-home-titulo">
+
+    <div class="promo-home__contenido">
+
+        <span class="seccion__etiqueta">
+            PROMOCIONES GIALLO
+        </span>
+
+        <h2
+            id="promo-home-titulo"
+            class="promo-home__titulo">
+
+            Más sabor,
+            mejor precio.
+
+        </h2>
+
+        <p class="promo-home__texto">
+
+            Disfrutá tus sabores favoritos y aprovechá
+            nuestras opciones especiales abonando en efectivo.
+
+        </p>
+
+
+        <div class="promo-home__destacada">
+
+            <span class="promo-home__destacada-etiqueta">
+                OFERTA
+            </span>
+
+            <strong>
+                2 kg
+            </strong>
+
+            <span>
+                8 sabores
+            </span>
+
+            <b>
+                $40.000
+            </b>
+
+            <small>
+                En efectivo
+            </small>
+
+        </div>
+
+
+        <a
+            class="btn btn--primario"
+            href="./pages/promociones.html">
+
+            Ver promociones
+
+        </a>
+
+    </div>
+
+
+    <div class="promo-home__imagen">
+
+        <img
+            src="./images/promocion-giallo-efectivo.jpg"
+            alt="Promoción de Giallo Heladería Gourmet con descuentos en efectivo">
+
+    </div>
+
+</section>
+
+
+        <!-- LLAMADO A LA ACCIÓN -->
+
+        <section
+            class="cta"
+            aria-labelledby="cta-titulo">
+
+            <div class="cta__contenido">
+
+                <span class="seccion__etiqueta">
+                    TE ESPERAMOS
+                </span>
+
+                <h2
+                    id="cta-titulo"
+                    class="cta__titulo">
+
+                    Vení a conocer Giallo
+
+                </h2>
+
+                <p class="cta__texto">
+
+                    Estamos en San Bernardo para compartir
+                    nuestros sabores con vos.
+
+                </p>
+
+                <a
+                    class="btn btn--primario"
+                    href="./pages/contacto.html">
+
+                    Contactanos
+
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <div class="footer__contenedor">
+
+
+            <div class="footer__marca">
+
+                <img
+                    class="footer__logo"
+                    src="./images/logo-giallo-heladeria.png"
+                    alt="Giallo Heladería Gourmet">
+
+                <p class="footer__texto">
+
+                    Heladería Gourmet en San Bernardo.
+                    Sabores artesanales y momentos para disfrutar.
+
+                </p>
+
+            </div>
+
+
+            <div class="footer__columna">
+
+                <h2 class="footer__titulo">
+                    Navegación
+                </h2>
+
+                <ul class="footer__lista">
+
+                    <li>
+                        <a
+                            href="./index.html">
+                            Inicio
+                        </a>
+                    </li>
+
+                    <li>
+                        <a
+                            href="./pages/sabores.html">
+                            Sabores
+                        </a>
+                    </li>
+
+                    <li>
+                        <a
+                            href="./pages/promociones.html">
+                            Promociones
+                        </a>
+                    </li>
+
+                    <li>
+                        <a
+                            href="./pages/nosotros.html">
+                            Nosotros
+                        </a>
+                    </li>
+
+                    <li>
+                        <a
+                            href="./pages/contacto.html">
+                            Contacto
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+            <div class="footer__columna">
+
+                <h2 class="footer__titulo">
+                    Encontranos
+                </h2>
+
+                <p class="footer__texto">
+                    San Bernardo
+                </p>
+
+                <p class="footer__texto">
+                    Costa Atlántica
+                </p>
+
+                <p class="footer__texto">
+                    Instagram · Facebook · WhatsApp
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer__bottom">
+
+            <p>
+                © 2026 Giallo Heladería Gourmet.
+                Todos los derechos reservados.
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>

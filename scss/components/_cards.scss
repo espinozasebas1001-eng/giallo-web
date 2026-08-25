@@ -1,0 +1,61 @@
+@use "../utilities/variables" as *;
+
+.card {
+    overflow: hidden;
+
+    background-color: $color-blanco;
+
+    border-radius: $radio-borde-grande;
+
+    box-shadow: $sombra-suave;
+
+    transition:
+        transform $transicion-normal,
+        box-shadow $transicion-normal;
+
+    &:hover {
+        transform: translateY(-8px);
+        box-shadow: $sombra-hover;
+    }
+}
+
+.card__imagen {
+    overflow: hidden;
+
+    img {
+        transition: transform $transicion-lenta;
+    }
+
+    .card:hover & img {
+        transform: scale(1.05);
+    }
+}
+
+.card__contenido {
+    padding: $espaciado-grande;
+}
+
+.card__categoria {
+    display: block;
+
+    margin-bottom: $espaciado-pequeno;
+
+    color: $color-secundario;
+
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.card__titulo {
+    margin-bottom: $espaciado-pequeno;
+
+    font-size: 1.3rem;
+}
+
+.card__texto {
+    color: $color-texto-claro;
+
+    font-size: 0.9rem;
+}

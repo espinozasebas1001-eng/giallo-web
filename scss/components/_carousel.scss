@@ -1,0 +1,56 @@
+@use "../utilities/variables" as *;
+
+.carousel {
+    position: relative;
+
+    overflow: hidden;
+
+    border-radius: $radio-borde-grande;
+
+    box-shadow: $sombra-suave;
+}
+
+.carousel__imagen {
+    width: 100%;
+    height: 450px;
+
+    object-fit: cover;
+}
+
+.carousel__control {
+    position: absolute;
+
+    top: 50%;
+
+    width: 45px;
+    height: 45px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: $radio-redondo;
+
+    background-color: $color-primario;
+
+    color: $color-blanco;
+
+    transform: translateY(-50%);
+
+    transition:
+        background-color $transicion-normal,
+        transform $transicion-normal;
+
+    &:hover {
+        background-color: $color-secundario;
+        transform: translateY(-50%) scale(1.05);
+    }
+
+    &--prev {
+        left: $espaciado-medio;
+    }
+
+    &--next {
+        right: $espaciado-medio;
+    }
+}

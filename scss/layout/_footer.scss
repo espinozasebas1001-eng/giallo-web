@@ -1,0 +1,77 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+.footer {
+    margin-top: $espaciado-xxl;
+
+    padding: $espaciado-xl $espaciado-medio;
+
+    background-color: $color-primario;
+    color: $color-blanco;
+}
+
+.footer__contenedor {
+    width: min(100%, $ancho-contenedor);
+    margin: 0 auto;
+
+    display: grid;
+    gap: $espaciado-grande;
+}
+
+.footer__logo {
+    width: 90px;
+    margin-bottom: $espaciado-medio;
+}
+
+.footer__titulo {
+    margin-bottom: $espaciado-pequeno;
+
+    color: $color-secundario;
+
+    font-size: 1.1rem;
+}
+
+.footer__texto {
+    color: rgba(255, 255, 255, 0.8);
+
+    font-size: 0.9rem;
+}
+
+.footer__lista {
+    display: flex;
+    flex-direction: column;
+    gap: $espaciado-pequeno;
+}
+
+.footer__lista a {
+    color: rgba(255, 255, 255, 0.85);
+    
+    transition:
+        color $transicion-normal,
+        transform $transicion-normal;
+
+    &:hover {
+        color: $color-secundario;
+        transform: translateX(4px);
+    }
+}
+
+.footer__copyright {
+    margin-top: $espaciado-grande;
+    padding-top: $espaciado-medio;
+
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+
+    color: rgba(255, 255, 255, 0.65);
+
+    font-size: 0.8rem;
+    text-align: center;
+}
+
+@include responsive(tablet) {
+
+    .footer__contenedor {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+}

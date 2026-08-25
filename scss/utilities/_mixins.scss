@@ -1,0 +1,60 @@
+@use "variables" as *;
+
+
+// ==============================
+// CONTENEDOR
+// ==============================
+
+@mixin contenedor {
+    width: min(100% - 40px, $ancho-contenedor);
+    margin-inline: auto;
+}
+
+
+// ==============================
+// IMAGEN RESPONSIVE
+// ==============================
+
+@mixin imagen-responsive {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+
+// ==============================
+// CENTRAR CONTENIDO
+// ==============================
+
+@mixin texto-centrado {
+    text-align: center;
+}
+
+
+// ==============================
+// RESPONSIVE
+// ==============================
+
+@mixin responsive($dispositivo) {
+
+    @if $dispositivo == tablet {
+
+        @media (min-width: $breakpoint-tablet) {
+            @content;
+        }
+
+    } @else if $dispositivo == desktop {
+
+        @media (min-width: $breakpoint-desktop) {
+            @content;
+        }
+
+    } @else if $dispositivo == large {
+
+        @media (min-width: $breakpoint-large) {
+            @content;
+        }
+
+    }
+
+}

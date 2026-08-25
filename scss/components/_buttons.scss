@@ -1,0 +1,84 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+.btn {
+    display: inline-block;
+
+    padding: $espaciado-pequeno $espaciado-medio;
+
+    border: 2px solid transparent;
+    border-radius: $radio-borde;
+
+    font-family: $fuente-principal;
+    font-weight: 600;
+    text-decoration: none;
+
+    cursor: pointer;
+
+    transition:
+        transform $transicion-normal,
+        background-color $transicion-normal,
+        color $transicion-normal,
+        border-color $transicion-normal,
+        box-shadow $transicion-normal;
+}
+
+
+// ==============================
+// BOTÓN PRIMARIO
+// ==============================
+
+.btn--primario {
+    background-color: $color-secundario;
+    color: $color-blanco;
+    border-color: $color-secundario;
+
+    &:hover {
+        background-color: $color-primario;
+        border-color: $color-primario;
+
+        transform: translateY(-3px);
+
+        box-shadow: $sombra-hover;
+    }
+
+    &:active {
+        transform: translateY(0);
+        box-shadow: $sombra-suave;
+    }
+}
+
+
+// ==============================
+// BOTÓN SECUNDARIO
+// ==============================
+
+.btn--secundario {
+    background-color: transparent;
+    color: $color-primario;
+    border-color: $color-primario;
+
+    &:hover {
+        background-color: $color-primario;
+        color: $color-blanco;
+
+        transform: translateY(-3px);
+    }
+
+    &:active {
+        transform: translateY(0);
+    }
+}
+
+
+// ==============================
+// TABLET
+// ==============================
+
+@include responsive(tablet) {
+
+    .btn {
+        padding: $espaciado-pequeno $espaciado-grande;
+    }
+
+}

@@ -1,0 +1,519 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+
+// ========================================
+// PROMOCIONES - HOME
+// ========================================
+
+.promo-home {
+    @include contenedor;
+
+    display: grid;
+
+    align-items: center;
+
+    gap: $espaciado-xl;
+
+    padding-block: $espaciado-xxl;
+}
+
+
+// ========================================
+// CONTENIDO
+// ========================================
+
+.promo-home__contenido {
+    max-width: 600px;
+}
+
+.promo-home__titulo {
+    margin-bottom: $espaciado-medio;
+}
+
+.promo-home__texto {
+    max-width: 550px;
+
+    margin-bottom: $espaciado-grande;
+
+    color: $color-texto-claro;
+
+    font-size: 1rem;
+    line-height: 1.8;
+}
+
+
+// ========================================
+// PROMOCIÓN DESTACADA
+// ========================================
+
+.promo-home__destacada {
+    display: grid;
+
+    grid-template-columns: auto 1fr;
+
+    align-items: center;
+
+    column-gap: $espaciado-medio;
+    row-gap: 2px;
+
+    max-width: 420px;
+
+    margin-bottom: $espaciado-grande;
+    padding: $espaciado-medio;
+
+    background-color: $color-crema;
+
+    border-left: 4px solid $color-secundario;
+    border-radius: $radio-borde;
+
+    box-shadow: $sombra-suave;
+}
+
+.promo-home__destacada-etiqueta {
+    grid-row: span 3;
+
+    display: grid;
+
+    width: 58px;
+    height: 58px;
+
+    place-items: center;
+
+    background-color: $color-primario;
+
+    color: $color-blanco;
+
+    border-radius: 50%;
+
+    font-size: 0.65rem;
+    font-weight: 700;
+
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.promo-home__destacada strong {
+    color: $color-primario;
+
+    font-size: 1.5rem;
+    line-height: 1;
+}
+
+.promo-home__destacada span:not(.promo-home__destacada-etiqueta) {
+    color: $color-texto-claro;
+
+    font-size: 0.85rem;
+}
+
+.promo-home__destacada b {
+    color: $color-primario;
+
+    font-size: 1.4rem;
+}
+
+.promo-home__destacada small {
+    color: $color-texto-claro;
+
+    font-size: 0.7rem;
+}
+
+
+// ========================================
+// IMAGEN
+// ========================================
+
+.promo-home__imagen {
+    overflow: hidden;
+
+    border-radius: $radio-borde-grande;
+
+    box-shadow: $sombra-hover;
+}
+
+.promo-home__imagen img {
+    display: block;
+
+    width: 100%;
+    height: auto;
+
+    transition: transform $transicion-lenta;
+}
+
+.promo-home__imagen:hover img {
+    transform: scale(1.02);
+}
+
+
+// ========================================
+// TABLET
+// ========================================
+
+@include responsive(tablet) {
+
+    .promo-home__destacada {
+        grid-template-columns: auto 1fr;
+
+        padding: $espaciado-grande;
+    }
+
+}
+
+
+// ========================================
+// DESKTOP
+// ========================================
+
+@include responsive(desktop) {
+
+    .promo-home {
+        grid-template-columns: 0.9fr 1.1fr;
+
+        gap: $espaciado-xxl;
+    }
+
+    .promo-home__imagen {
+        max-height: 720px;
+
+        justify-self: end;
+    }
+
+}
+// ========================================
+// PÁGINA DE PROMOCIONES
+// ========================================
+
+.promociones-promos {
+    @include contenedor;
+
+    padding-block: $espaciado-xxl;
+}
+
+.promociones-promos__grid {
+    display: grid;
+
+    grid-template-columns: 1fr;
+
+    gap: $espaciado-medio;
+
+    margin-top: $espaciado-xl;
+}
+
+
+// ========================================
+// OFERTA
+// ========================================
+
+.promo-oferta {
+    position: relative;
+
+    overflow: hidden;
+
+    padding: $espaciado-grande;
+
+    background-color: $color-blanco;
+
+    border-radius: $radio-borde-grande;
+
+    box-shadow: $sombra-suave;
+
+    transition:
+        transform $transicion-normal,
+        box-shadow $transicion-normal;
+
+    &:hover {
+        transform: translateY(-6px);
+
+        box-shadow: $sombra-hover;
+    }
+}
+
+.promo-oferta__numero {
+    display: block;
+
+    margin-bottom: $espaciado-medio;
+
+    color: $color-secundario;
+
+    font-size: 0.8rem;
+    font-weight: 700;
+
+    letter-spacing: 1px;
+}
+
+.promo-oferta__categoria {
+    display: block;
+
+    margin-bottom: $espaciado-pequeno;
+
+    color: $color-texto-claro;
+
+    font-size: 0.7rem;
+    font-weight: 600;
+
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.promo-oferta__titulo {
+    margin-bottom: $espaciado-xs;
+
+    color: $color-primario;
+
+    font-size: 2.5rem;
+}
+
+.promo-oferta__sabores {
+    margin-bottom: $espaciado-grande;
+
+    color: $color-texto-claro;
+
+    font-size: 1rem;
+}
+
+.promo-oferta__precio {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 3px;
+
+    padding-top: $espaciado-medio;
+
+    border-top: 1px solid rgba(43, 37, 34, 0.1);
+}
+
+.promo-oferta__precio span {
+    color: $color-primario;
+
+    font-size: 1.8rem;
+    font-weight: 700;
+}
+
+.promo-oferta__precio small {
+    color: $color-texto-claro;
+
+    font-size: 0.75rem;
+}
+
+
+// ========================================
+// OFERTA DESTACADA
+// ========================================
+
+.promo-oferta--destacada {
+    background-color: $color-primario;
+
+    color: $color-blanco;
+
+    transform: scale(1);
+
+    &:hover {
+        transform: translateY(-6px);
+    }
+}
+
+.promo-oferta--destacada .promo-oferta__numero,
+.promo-oferta--destacada .promo-oferta__categoria {
+    color: $color-secundario;
+}
+
+.promo-oferta--destacada .promo-oferta__titulo {
+    color: $color-blanco;
+}
+
+.promo-oferta--destacada .promo-oferta__sabores {
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.promo-oferta--destacada .promo-oferta__precio {
+    border-top-color: rgba(255, 255, 255, 0.2);
+}
+
+.promo-oferta--destacada .promo-oferta__precio span {
+    color: $color-secundario;
+}
+
+.promo-oferta--destacada .promo-oferta__precio small {
+    color: rgba(255, 255, 255, 0.75);
+}
+
+
+// ========================================
+// BADGE
+// ========================================
+
+.promo-oferta__badge {
+    position: absolute;
+
+    top: $espaciado-medio;
+    right: $espaciado-medio;
+
+    padding: 6px 12px;
+
+    background-color: $color-secundario;
+
+    color: $color-primario;
+
+    border-radius: 50px;
+
+    font-size: 0.65rem;
+    font-weight: 700;
+
+    letter-spacing: 1px;
+}
+
+
+// ========================================
+// BENEFICIOS
+// ========================================
+
+.promo-beneficios {
+    @include contenedor;
+
+    display: grid;
+
+    align-items: center;
+
+    gap: $espaciado-xl;
+
+    padding-block: $espaciado-xxl;
+}
+
+.promo-beneficios__contenido {
+    max-width: 650px;
+}
+
+.promo-beneficios__titulo {
+    margin-bottom: $espaciado-medio;
+}
+
+.promo-beneficios__texto {
+    color: $color-texto-claro;
+
+    line-height: 1.8;
+}
+
+.promo-beneficios__dato {
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    min-height: 250px;
+
+    padding: $espaciado-grande;
+
+    background-color: $color-crema;
+
+    border-radius: $radio-borde-grande;
+
+    text-align: center;
+}
+
+.promo-beneficios__dato strong {
+    color: $color-primario;
+
+    font-size: 5rem;
+    line-height: 1;
+}
+
+.promo-beneficios__dato span {
+    max-width: 180px;
+
+    margin-top: $espaciado-pequeno;
+
+    color: $color-texto-claro;
+
+    font-size: 0.9rem;
+}
+
+
+// ========================================
+// DELIVERY
+// ========================================
+
+.promo-delivery {
+    @include contenedor;
+
+    padding-bottom: $espaciado-xxl;
+}
+
+.promo-delivery__contenido {
+    display: flex;
+
+    align-items: center;
+
+    gap: $espaciado-medio;
+
+    padding: $espaciado-grande;
+
+    background-color: $color-crema;
+
+    border-radius: $radio-borde-grande;
+}
+
+.promo-delivery__icono {
+    display: grid;
+
+    width: 60px;
+    height: 60px;
+
+    flex-shrink: 0;
+
+    place-items: center;
+
+    background-color: $color-primario;
+
+    border-radius: 50%;
+
+    font-size: 1.5rem;
+}
+
+.promo-delivery h2 {
+    margin-bottom: $espaciado-xs;
+
+    font-size: 1.5rem;
+}
+
+.promo-delivery p {
+    color: $color-texto-claro;
+
+    font-size: 0.9rem;
+}
+
+
+// ========================================
+// RESPONSIVE
+// ========================================
+
+@include responsive(tablet) {
+
+    .promociones-promos__grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+@include responsive(desktop) {
+
+    .promociones-promos__grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .promo-oferta--destacada {
+        transform: scale(1.03);
+
+        &:hover {
+            transform: scale(1.03) translateY(-6px);
+        }
+    }
+
+    .promo-beneficios {
+        grid-template-columns: 1.4fr 0.6fr;
+    }
+
+}

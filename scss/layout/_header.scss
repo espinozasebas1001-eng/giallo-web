@@ -1,0 +1,36 @@
+@use "../utilities/variables" as *;
+
+.header {
+    width: 100%;
+
+    background-color: $color-primario;
+
+    box-shadow: $sombra-suave;
+
+    position: relative;
+    z-index: 1000;
+}
+
+.header__contenedor {
+    width: min(100% - 40px, $ancho-contenedor);
+    min-height: 80px;
+
+    margin: 0 auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.header__logo {
+    width: 120px;
+    height: auto;
+
+    display: block;
+
+    transition: transform $transicion-normal;
+
+    &:hover {
+        transform: scale(1.05);
+    }
+}

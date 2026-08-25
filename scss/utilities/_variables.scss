@@ -1,0 +1,86 @@
+// ==============================
+// COLORES
+// ==============================
+
+$color-primario: #6B1E3A;
+$color-primario-hover: #52152C;
+
+$color-secundario: #D9A441;
+$color-secundario-hover: #B8872F;
+
+$color-crema: #FFF8EC;
+$color-fondo: #FFFCF7;
+
+$color-texto: #2B2522;
+$color-texto-claro: #6B625D;
+
+$color-blanco: #FFFFFF;
+$color-negro: #000000;
+
+
+// ==============================
+// TIPOGRAFÍA
+// ==============================
+
+$fuente-principal: "Poppins", sans-serif;
+
+$fuente-titulo: "Poppins", sans-serif;
+
+
+// ==============================
+// ESPACIADOS
+// ==============================
+
+$espaciado-xs: 5px;
+$espaciado-pequeno: 10px;
+$espaciado-medio: 20px;
+$espaciado-grande: 40px;
+$espaciado-xl: 60px;
+$espaciado-xxl: 90px;
+
+
+// ==============================
+// CONTENEDORES
+// ==============================
+
+$ancho-contenedor: 1200px;
+
+
+// ==============================
+// BORDES
+// ==============================
+
+$radio-borde: 10px;
+$radio-borde-grande: 20px;
+$radio-redondo: 50%;
+
+
+// ==============================
+// SOMBRAS
+// ==============================
+
+$sombra-suave: 0 8px 25px rgba(0, 0, 0, 0.08);
+
+$sombra-hover: 0 15px 35px rgba(0, 0, 0, 0.15);
+
+
+// ==============================
+// TRANSICIONES
+// ==============================
+
+$transicion-rapida: 0.2s ease;
+
+$transicion-normal: 0.3s ease;
+
+$transicion-lenta: 0.5s ease;
+
+
+// ==============================
+// BREAKPOINTS
+// ==============================
+
+$breakpoint-tablet: 768px;
+
+$breakpoint-desktop: 1024px;
+
+$breakpoint-large: 1200px;

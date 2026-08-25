@@ -1,0 +1,55 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+h1,
+h2,
+h3,
+h4 {
+    margin: 0;
+
+    color: $color-primario;
+
+    font-family: $fuente-titulo;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+h1 {
+    font-size: 2.5rem;
+}
+
+h2 {
+    font-size: 2rem;
+}
+
+h3 {
+    font-size: 1.4rem;
+}
+
+p {
+    margin: 0;
+}
+
+@include responsive(tablet) {
+
+    h1 {
+        font-size: 3.2rem;
+    }
+
+    h2 {
+        font-size: 2.4rem;
+    }
+
+}
+
+@include responsive(desktop) {
+
+    h1 {
+        font-size: 4rem;
+    }
+
+    h2 {
+        font-size: 2.8rem;
+    }
+
+}
