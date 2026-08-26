@@ -5,7 +5,7 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "sass": "sass scss/main.scss styles/style.css"
+    "sass": "sass --load-path=node_modules scss/main.scss styles/style.css"
   },
   "keywords": [],
   "author": "",
@@ -13,5 +13,8 @@
   "type": "commonjs",
   "devDependencies": {
     "sass": "^1.102.0"
+  },
+  "dependencies": {
+    "bootstrap": "^5.3.8"
   }
 }
