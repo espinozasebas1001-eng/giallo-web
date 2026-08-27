@@ -1,7 +1,7 @@
 @use "../utilities/variables" as *;
 @use "../utilities/mixins" as *;
 
-.btn {
+%btn-base {
     display: inline-block;
 
     padding: $espaciado-pequeno $espaciado-medio;
@@ -23,12 +23,17 @@
         box-shadow $transicion-normal;
 }
 
+.btn {
+    @extend %btn-base;
+}
+
 
 // ==============================
 // BOTÓN PRIMARIO
 // ==============================
 
 .btn--primario {
+    @extend %btn-base;
     background-color: $color-secundario;
     color: $color-blanco;
     border-color: $color-secundario;
@@ -54,6 +59,7 @@
 // ==============================
 
 .btn--secundario {
+    @extend %btn-base;
     background-color: transparent;
     color: $color-primario;
     border-color: $color-primario;

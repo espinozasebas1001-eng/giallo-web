@@ -1,6 +1,12 @@
 @use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
 
-.card {
+
+// ========================================
+// CARDS GENERALES
+// ========================================
+
+.card-giallo {
     overflow: hidden;
 
     background-color: $color-blanco;
@@ -14,48 +20,176 @@
         box-shadow $transicion-normal;
 
     &:hover {
-        transform: translateY(-8px);
+        transform: translateY(-6px);
+
         box-shadow: $sombra-hover;
     }
 }
 
-.card__imagen {
+
+// ========================================
+// IMAGEN
+// ========================================
+
+.card-giallo__imagen {
     overflow: hidden;
 
-    img {
-        transition: transform $transicion-lenta;
-    }
-
-    .card:hover & img {
-        transform: scale(1.05);
-    }
+    background-color: $color-crema;
 }
 
-.card__contenido {
-    padding: $espaciado-grande;
+.card-giallo__imagen img {
+    @include imagen-responsive;
+
+    transition: transform $transicion-lenta;
 }
 
-.card__categoria {
-    display: block;
-
-    margin-bottom: $espaciado-pequeno;
-
-    color: $color-secundario;
-
-    font-size: 0.8rem;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 1px;
+.card-giallo:hover .card-giallo__imagen img {
+    transform: scale(1.04);
 }
 
-.card__titulo {
-    margin-bottom: $espaciado-pequeno;
 
-    font-size: 1.3rem;
+// ========================================
+// CONTENIDO
+// ========================================
+
+.card-giallo__contenido {
+    padding: $espaciado-medio;
 }
 
-.card__texto {
+.card-giallo__contenido h3 {
+    margin-bottom: $espaciado-xs;
+
+    color: $color-primario;
+
+    font-size: 1.2rem;
+}
+
+.card-giallo__contenido p {
     color: $color-texto-claro;
 
     font-size: 0.9rem;
+    line-height: 1.7;
+}
+
+
+// ========================================
+// CARDS DESTACADAS DEL HOME
+// ========================================
+
+.sabores-destacados {
+    @include contenedor;
+
+    padding-block: $espaciado-xxl;
+}
+
+.sabores-destacados__grid {
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: $espaciado-medio;
+
+    margin-top: $espaciado-xl;
+}
+
+.sabor-destacado {
+    overflow: hidden;
+
+    background-color: $color-blanco;
+
+    border-radius: $radio-borde-grande;
+
+    box-shadow: $sombra-suave;
+
+    transition:
+        transform $transicion-normal,
+        box-shadow $transicion-normal;
+
+    &:hover {
+        transform: translateY(-6px);
+
+        box-shadow: $sombra-hover;
+    }
+}
+
+.sabor-destacado__imagen {
+    overflow: hidden;
+
+    aspect-ratio: 1 / 1;
+
+    background-color: $color-crema;
+}
+
+.sabor-destacado__imagen img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    transition: transform $transicion-lenta;
+}
+
+.sabor-destacado:hover .sabor-destacado__imagen img {
+    transform: scale(1.05);
+}
+
+.sabor-destacado__contenido {
+    padding: $espaciado-medio;
+}
+
+.sabor-destacado__contenido span {
+    display: block;
+
+    margin-bottom: $espaciado-xs;
+
+    color: $color-secundario;
+
+    font-size: 0.65rem;
+    font-weight: 700;
+
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.sabor-destacado__contenido h3 {
+    color: $color-primario;
+
+    font-size: 1.1rem;
+}
+
+
+// ========================================
+// ACCIÓN
+// ========================================
+
+.seccion__accion {
+    display: flex;
+
+    justify-content: center;
+
+    margin-top: $espaciado-xl;
+}
+
+
+// ========================================
+// RESPONSIVE
+// ========================================
+
+@include responsive(tablet) {
+
+    .sabores-destacados__grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+}
+
+
+@include responsive(desktop) {
+
+    .sabores-destacados__grid {
+        grid-template-columns: repeat(6, 1fr);
+
+        gap: $espaciado-medio;
+    }
+
 }
