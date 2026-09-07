@@ -116,10 +116,10 @@ styles/style.css
 
 Despliegue
 
-El sitio será desplegado mediante Vercel.
+El sitio está desplegado mediante Vercel.
 
 URL del sitio:
-Pendiente de despliegue.
+https://giallo-web.vercel.app
 
 Autor
 
