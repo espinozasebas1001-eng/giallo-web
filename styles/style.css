@@ -638,6 +638,85 @@ p {
     font-size: 1.05rem;
   }
 }
+.sabores-destacados {
+  width: min(100% - 40px, 1200px);
+  margin-inline: auto;
+  padding-block: 60px;
+}
+
+.sabores-destacados__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+  margin-top: 40px;
+}
+
+.sabor-destacado {
+  overflow: hidden;
+  background-color: #FFFFFF;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.sabor-destacado:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+.sabor-destacado__imagen {
+  aspect-ratio: 1/1;
+  overflow: hidden;
+  background-color: #FFF8EC;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sabor-destacado__imagen img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transition: transform 0.5s ease;
+}
+
+.sabor-destacado:hover .sabor-destacado__imagen img {
+  transform: scale(1.05);
+}
+
+.sabor-destacado__contenido {
+  padding: 20px;
+  text-align: center;
+}
+
+.sabor-destacado__contenido span {
+  display: block;
+  margin-bottom: 5px;
+  color: #D9A441;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.sabor-destacado__contenido h3 {
+  margin: 0;
+  color: #6B1E3A;
+  font-size: 1.1rem;
+}
+
+@media (min-width: 768px) {
+  .sabores-destacados__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (min-width: 1024px) {
+  .sabores-destacados__grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+  }
+  .sabor-destacado__contenido h3 {
+    font-size: 1.15rem;
+  }
+}
 .promo-home {
   width: min(100% - 40px, 1200px);
   margin-inline: auto;
@@ -971,6 +1050,49 @@ p {
   }
   .promo-beneficios {
     grid-template-columns: 1.4fr 0.6fr;
+  }
+}
+.promo-pago {
+  width: min(100% - 40px, 1200px);
+  margin-inline: auto;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-top: 40px;
+  margin-bottom: 60px;
+  padding: 20px 40px;
+  background-color: #FFF8EC;
+  border-left: 4px solid #D9A441;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+.promo-pago > span {
+  display: grid;
+  width: 56px;
+  height: 56px;
+  flex-shrink: 0;
+  place-items: center;
+  background-color: #6B1E3A;
+  border-radius: 50%;
+  font-size: 1.4rem;
+}
+
+.promo-pago h3 {
+  margin: 0 0 5px;
+  color: #6B1E3A;
+  font-size: 1.2rem;
+}
+
+.promo-pago p {
+  margin: 0;
+  color: #6B625D;
+  font-size: 0.9rem;
+}
+
+@media (min-width: 768px) {
+  .promo-pago {
+    padding: 40px;
   }
 }
 .seccion__encabezado {

@@ -517,3 +517,69 @@
     }
 
 }
+// ========================================
+// MEDIOS DE PAGO
+// ========================================
+
+.promo-pago {
+    @include contenedor;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: $espaciado-medio;
+
+    margin-top: $espaciado-grande;
+    margin-bottom: $espaciado-xl;
+
+    padding: $espaciado-medio $espaciado-grande;
+
+    background-color: $color-crema;
+
+    border-left: 4px solid $color-secundario;
+    border-radius: $radio-borde-grande;
+
+    box-shadow: $sombra-suave;
+}
+
+.promo-pago > span {
+    display: grid;
+
+    width: 56px;
+    height: 56px;
+
+    flex-shrink: 0;
+
+    place-items: center;
+
+    background-color: $color-primario;
+
+    border-radius: 50%;
+
+    font-size: 1.4rem;
+}
+
+.promo-pago h3 {
+    margin: 0 0 $espaciado-xs;
+
+    color: $color-primario;
+
+    font-size: 1.2rem;
+}
+
+.promo-pago p {
+    margin: 0;
+
+    color: $color-texto-claro;
+
+    font-size: 0.9rem;
+}
+
+@include responsive(tablet) {
+
+    .promo-pago {
+        padding: $espaciado-grande;
+    }
+
+}

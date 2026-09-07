@@ -171,3 +171,126 @@
     }
 
 }
+// ========================================
+// SABORES DESTACADOS - INICIO
+// ========================================
+
+.sabores-destacados {
+    @include contenedor;
+
+    padding-block: $espaciado-xl;
+}
+
+.sabores-destacados__grid {
+    display: grid;
+
+    grid-template-columns: 1fr;
+
+    gap: $espaciado-medio;
+
+    margin-top: $espaciado-grande;
+}
+
+.sabor-destacado {
+    overflow: hidden;
+
+    background-color: $color-blanco;
+
+    border-radius: $radio-borde-grande;
+
+    box-shadow: $sombra-suave;
+
+    transition:
+        transform $transicion-normal,
+        box-shadow $transicion-normal;
+
+    &:hover {
+        transform: translateY(-6px);
+
+        box-shadow: $sombra-hover;
+    }
+}
+
+.sabor-destacado__imagen {
+    aspect-ratio: 1 / 1;
+
+    overflow: hidden;
+
+    background-color: $color-crema;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+}
+
+.sabor-destacado__imagen img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: contain;
+
+    transition: transform $transicion-lenta;
+}
+
+.sabor-destacado:hover .sabor-destacado__imagen img {
+    transform: scale(1.05);
+}
+
+.sabor-destacado__contenido {
+    padding: $espaciado-medio;
+
+    text-align: center;
+}
+
+.sabor-destacado__contenido span {
+    display: block;
+
+    margin-bottom: $espaciado-xs;
+
+    color: $color-secundario;
+
+    font-size: 0.75rem;
+
+    font-weight: 700;
+
+    letter-spacing: 1px;
+}
+
+.sabor-destacado__contenido h3 {
+    margin: 0;
+
+    color: $color-primario;
+
+    font-size: 1.1rem;
+}
+
+// ========================================
+// SABORES DESTACADOS - RESPONSIVE
+// ========================================
+
+@include responsive(tablet) {
+
+    .sabores-destacados__grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@include responsive(desktop) {
+
+    .sabores-destacados__grid {
+        grid-template-columns: repeat(3, 1fr);
+
+        gap: $espaciado-grande;
+    }
+
+    .sabor-destacado__contenido h3 {
+        font-size: 1.15rem;
+    }
+
+}
+
+// ========================================
+// FIN SABORES DESTACADOS
+// ========================================
