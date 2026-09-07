@@ -20,7 +20,11 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
 
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
+<link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+    crossorigin="anonymous">
     <link
         href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
         rel="stylesheet">
@@ -29,6 +33,7 @@
 
     <title>Sabores | Giallo Heladería Gourmet</title>
 
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
 </head>
 
 
@@ -50,7 +55,7 @@
 
             <img
                 class="header__logo"
-                src="../images/logo-giallo-heladeria.png"
+                src="../assets/logo-giallo-heladeria.png"
                 alt="Giallo Heladería Gourmet">
 
         </a>
@@ -61,14 +66,7 @@
         <input
             type="checkbox"
             id="menu-toggle"
-            class="nav__checkbox">
-
-        <label
             for="menu-toggle"
-            class="nav__toggle"
-            aria-label="Abrir menú de navegación">
-
-            <span></span>
             <span></span>
             <span></span>
 
@@ -77,47 +75,61 @@
 
         <!-- NAVEGACIÓN -->
 
-        <nav
-            class="nav"
-            aria-label="Navegación principal">
+<nav class="navbar navbar-dark navbar-expand-lg nav" aria-label="Navegación principal">
 
-            <ul class="nav__lista">
+    <div class="container-fluid">
 
-                <li>
+        <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarGiallo"
+            aria-controls="navbarGiallo"
+            aria-expanded="false"
+            aria-label="Abrir menú">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarGiallo">
+
+            <ul class="navbar-nav nav__lista">
+
+                <li class="nav-item">
                     <a
-                        class="nav__link"
+                        class="nav-link nav__link"
                         href="../index.html">
                         Inicio
                     </a>
                 </li>
 
-                <li>
+                <li class="nav-item">
                     <a
-                        class="nav__link nav__link--activo"
+                        class="nav-link nav__link nav__link--activo"
+                        aria-current="page"
                         href="./sabores.html">
                         Sabores
                     </a>
                 </li>
 
-                <li>
+                <li class="nav-item">
                     <a
-                        class="nav__link"
+                        class="nav-link nav__link"
                         href="./promociones.html">
                         Promociones
                     </a>
                 </li>
 
-                <li>
+                <li class="nav-item">
                     <a
-                        class="nav__link"
+                        class="nav-link nav__link"
                         href="./nosotros.html">
                         Nosotros
                     </a>
                 </li>
 
-                <li>
+                <li class="nav-item">
                     <a
-                        class="nav__link"
+                        class="nav-link nav__link"
                         href="./contacto.html">
                         Contacto
                     </a>
@@ -125,8 +137,11 @@
 
             </ul>
 
-        </nav>
+        </div>
 
+    </div>
+
+</nav>
 
         <a
             class="nav__boton"
@@ -176,7 +191,7 @@
         <div class="pagina-hero__imagen">
 
             <img
-                src="../images/sabores-helados-artesanales.png"
+                src="../assets/sabores-helados-artesanales.jpg"
                 alt="Variedad de sabores de Giallo Heladería Gourmet">
 
         </div>
@@ -242,70 +257,70 @@
 
             <article class="sabor-card">
                 <div class="sabor-card__imagen">
-                    <img src="../images/sabores/banana.png" alt="Helado de banana">
+                    <img src="../assets/sabores/banana.png" alt="Helado de banana">
                 </div>
                 <h3>Banana</h3>
             </article>
 
             <article class="sabor-card">
                 <div class="sabor-card__imagen">
-                    <img src="../images/sabores/banana-split.png" alt="Helado de banana split">
+                    <img src="../assets/sabores/banana-split.png" alt="Helado de banana split">
                 </div>
                 <h3>Banana Split</h3>
             </article>
 
             <article class="sabor-card">
                 <div class="sabor-card__imagen">
-                    <img src="../images/sabores/cereza.png" alt="Helado de cereza">
+                    <img src="../assets/sabores/cereza.png" alt="Helado de cereza">
                 </div>
                 <h3>Cereza</h3>
             </article>
 
             <article class="sabor-card">
                 <div class="sabor-card__imagen">
-                    <img src="../images/sabores/coco.png" alt="Helado de coco">
+                    <img src="../assets/sabores/coco.png" alt="Helado de coco">
                 </div>
                 <h3>Coco</h3>
             </article>
 
             <article class="sabor-card">
                 <div class="sabor-card__imagen">
-                    <img src="../images/sabores/frutilla.png" alt="Helado de frutilla">
+                    <img src="../assets/sabores/frutilla.png" alt="Helado de frutilla">
                 </div>
                 <h3>Frutilla</h3>
             </article>
 
             <article class="sabor-card">
                 <div class="sabor-card__imagen">
-                    <img src="../images/sabores/frutos-rojos.png" alt="Helado de frutos rojos">
+                    <img src="../assets/sabores/frutos-rojos.png" alt="Helado de frutos rojos">
                 </div>
                 <h3>Frutos Rojos</h3>
             </article>
 
             <article class="sabor-card">
                 <div class="sabor-card__imagen">
-                    <img src="../images/sabores/higos-al-cognac.png" alt="Helado de higos al cognac">
+                    <img src="../assets/sabores/higos-al-cognac.png" alt="Helado de higos al cognac">
                 </div>
                 <h3>Higos al Cognac</h3>
             </article>
 
             <article class="sabor-card">
                 <div class="sabor-card__imagen">
-                    <img src="../images/sabores/kinotos-al-whisky.png" alt="Helado de kinotos al whisky">
+                    <img src="../assets/sabores/kinotos-al-whisky.png" alt="Helado de kinotos al whisky">
                 </div>
                 <h3>Kinotos al Whisky</h3>
             </article>
 
             <article class="sabor-card">
                 <div class="sabor-card__imagen">
-                    <img src="../images/sabores/limon.png" alt="Helado de limón">
+                    <img src="../assets/sabores/limon.png" alt="Helado de limón">
                 </div>
                 <h3>Limón</h3>
             </article>
 
             <article class="sabor-card">
                 <div class="sabor-card__imagen">
-                    <img src="../images/sabores/maracuya.png" alt="Helado de maracuyá">
+                    <img src="../assets/sabores/maracuya.png" alt="Helado de maracuyá">
                 </div>
                 <h3>Maracuyá</h3>
             </article>
@@ -346,56 +361,56 @@
 
             <article class="sabor-card">
                 <div class="sabor-card__imagen">
-                    <img src="../images/sabores/anana.png" alt="Helado de ananá">
+                    <img src="../assets/sabores/anana.png" alt="Helado de ananá">
                 </div>
                 <h3>Ananá</h3>
             </article>
 
             <article class="sabor-card">
                 <div class="sabor-card__imagen">
-                    <img src="../images/sabores/frambuesa.png" alt="Helado de frambuesa">
+                    <img src="../assets/sabores/frambuesa.png" alt="Helado de frambuesa">
                 </div>
                 <h3>Frambuesa</h3>
             </article>
 
             <article class="sabor-card">
                 <div class="sabor-card__imagen">
-                    <img src="../images/sabores/frutilla-agua.png" alt="Helado de frutilla al agua">
+                    <img src="../assets/sabores/frutilla-agua.png" alt="Helado de frutilla al agua">
                 </div>
                 <h3>Frutilla</h3>
             </article>
 
             <article class="sabor-card">
                 <div class="sabor-card__imagen">
-                    <img src="../images/sabores/limon-agua.png" alt="Helado de limón al agua">
+                    <img src="../assets/sabores/limon-agua.png" alt="Helado de limón al agua">
                 </div>
                 <h3>Limón</h3>
             </article>
 
             <article class="sabor-card">
                 <div class="sabor-card__imagen">
-                    <img src="../images/sabores/manzana-verde.png" alt="Helado de manzana verde">
+                    <img src="../assets/sabores/manzana-verde.png" alt="Helado de manzana verde">
                 </div>
                 <h3>Manzana Verde</h3>
             </article>
 
             <article class="sabor-card">
                 <div class="sabor-card__imagen">
-                    <img src="../images/sabores/multifruta.png" alt="Helado multifruta">
+                    <img src="../assets/sabores/multifruta.png" alt="Helado multifruta">
                 </div>
                 <h3>Multifruta</h3>
             </article>
 
             <article class="sabor-card">
                 <div class="sabor-card__imagen">
-                    <img src="../images/sabores/pomelo-rosado.png" alt="Helado de pomelo rosado">
+                    <img src="../assets/sabores/pomelo-rosado.png" alt="Helado de pomelo rosado">
                 </div>
                 <h3>Pomelo Rosado</h3>
             </article>
 
             <article class="sabor-card">
                 <div class="sabor-card__imagen">
-                    <img src="../images/sabores/sandia.png" alt="Helado de sandía">
+                    <img src="../assets/sabores/sandia.png" alt="Helado de sandía">
                 </div>
                 <h3>Sandía</h3>
             </article>
@@ -436,21 +451,21 @@
 
             <article class="sabor-card">
                 <div class="sabor-card__imagen">
-                    <img src="../images/sabores/americana.png" alt="Helado de americana bajo en azúcar">
+                    <img src="../assets/sabores/americana.png" alt="Helado de americana bajo en azúcar">
                 </div>
                 <h3>Americana</h3>
             </article>
 
             <article class="sabor-card">
                 <div class="sabor-card__imagen">
-                    <img src="../images/sabores/chocolate.png" alt="Helado de chocolate bajo en azúcar">
+                    <img src="../assets/sabores/chocolate.png" alt="Helado de chocolate bajo en azúcar">
                 </div>
                 <h3>Chocolate</h3>
             </article>
 
             <article class="sabor-card">
                 <div class="sabor-card__imagen">
-                    <img src="../images/sabores/frutilla-bajo-azucar.png" alt="Helado de frutilla bajo en azúcar">
+                    <img src="../assets/sabores/frutilla-bajo-azucar.png" alt="Helado de frutilla bajo en azúcar">
                 </div>
                 <h3>Frutilla</h3>
             </article>
@@ -491,49 +506,49 @@
 
             <article class="sabor-card">
                 <div class="sabor-card__imagen">
-                    <img src="../images/sabores/chocotorta.png" alt="Helado de chocotorta">
+                    <img src="../assets/sabores/chocotorta.png" alt="Helado de chocotorta">
                 </div>
                 <h3>Chocotorta</h3>
             </article>
 
             <article class="sabor-card">
                 <div class="sabor-card__imagen">
-                    <img src="../images/sabores/dulce-de-leche-clasico.png" alt="Helado de dulce de leche clásico">
+                    <img src="../assets/sabores/dulce-de-leche-clasico.png" alt="Helado de dulce de leche clásico">
                 </div>
                 <h3>Dulce de Leche Clásico</h3>
             </article>
 
             <article class="sabor-card">
                 <div class="sabor-card__imagen">
-                    <img src="../images/sabores/dulce-de-leche-con-nuez.png" alt="Helado de dulce de leche con nuez">
+                    <img src="../assets/sabores/dulce-de-leche-con-nuez.png" alt="Helado de dulce de leche con nuez">
                 </div>
                 <h3>Dulce de Leche con Nuez</h3>
             </article>
 
             <article class="sabor-card">
                 <div class="sabor-card__imagen">
-                    <img src="../images/sabores/dulce-de-leche-granizado.png" alt="Helado de dulce de leche granizado">
+                    <img src="../assets/sabores/dulce-de-leche-granizado.png" alt="Helado de dulce de leche granizado">
                 </div>
                 <h3>Dulce de Leche Granizado</h3>
             </article>
 
             <article class="sabor-card">
                 <div class="sabor-card__imagen">
-                    <img src="../images/sabores/la-scaloneta.png" alt="Helado La Scaloneta">
+                    <img src="../assets/sabores/la-scaloneta.png" alt="Helado La Scaloneta">
                 </div>
                 <h3>La Scaloneta</h3>
             </article>
 
             <article class="sabor-card">
                 <div class="sabor-card__imagen">
-                    <img src="../images/sabores/serenito.png" alt="Helado Serenito">
+                    <img src="../assets/sabores/serenito.png" alt="Helado Serenito">
                 </div>
                 <h3>Serenito</h3>
             </article>
 
             <article class="sabor-card">
                 <div class="sabor-card__imagen">
-                    <img src="../images/sabores/dulce-de-leche-super.png" alt="Helado de dulce de leche súper">
+                    <img src="../assets/sabores/dulce-de-leche-super.png" alt="Helado de dulce de leche súper">
                 </div>
                 <h3>Dulce de Leche Súper</h3>
             </article>
@@ -574,112 +589,112 @@
 
             <article class="sabor-card">
                 <div class="sabor-card__imagen">
-                    <img src="../images/sabores/affogato.png" alt="Helado Affogato">
+                    <img src="../assets/sabores/affogato.png" alt="Helado Affogato">
                 </div>
                 <h3>Affogato</h3>
             </article>
 
             <article class="sabor-card">
                 <div class="sabor-card__imagen">
-                    <img src="../images/sabores/alfajor-maicena.png" alt="Helado de alfajor de maicena">
+                    <img src="../assets/sabores/alfajor-maicena.png" alt="Helado de alfajor de maicena">
                 </div>
                 <h3>Alfajor de Maicena</h3>
             </article>
 
             <article class="sabor-card">
                 <div class="sabor-card__imagen">
-                    <img src="../images/sabores/alfajor-esturion.png" alt="Helado de alfajor Esturión">
+                    <img src="../assets/sabores/alfajor-esturion.png" alt="Helado de alfajor Esturión">
                 </div>
                 <h3>Alfajor Esturión</h3>
             </article>
 
             <article class="sabor-card">
                 <div class="sabor-card__imagen">
-                    <img src="../images/sabores/bananita-dolca.png" alt="Helado de Bananita Dolca">
+                    <img src="../assets/sabores/bananita-dolca.png" alt="Helado de Bananita Dolca">
                 </div>
                 <h3>Bananita Dolca</h3>
             </article>
 
             <article class="sabor-card">
                 <div class="sabor-card__imagen">
-                    <img src="../images/sabores/cafe-con-leche.png" alt="Helado de café con leche">
+                    <img src="../assets/sabores/cafe-con-leche.png" alt="Helado de café con leche">
                 </div>
                 <h3>Café con Leche</h3>
             </article>
 
             <article class="sabor-card">
                 <div class="sabor-card__imagen">
-                    <img src="../images/sabores/chesse-cake-pistacho.png" alt="Helado de cheesecake de pistacho">
+                    <img src="../assets/sabores/chesse-cake-pistacho.png" alt="Helado de cheesecake de pistacho">
                 </div>
                 <h3>Cheesecake de Pistacho</h3>
             </article>
 
             <article class="sabor-card">
                 <div class="sabor-card__imagen">
-                    <img src="../images/sabores/flan-casero.png" alt="Helado de flan casero">
+                    <img src="../assets/sabores/flan-casero.png" alt="Helado de flan casero">
                 </div>
                 <h3>Flan Casero</h3>
             </article>
 
             <article class="sabor-card">
                 <div class="sabor-card__imagen">
-                    <img src="../images/sabores/mantecol-mix.png" alt="Helado Mantecol Mix">
+                    <img src="../assets/sabores/mantecol-mix.png" alt="Helado Mantecol Mix">
                 </div>
                 <h3>Mantecol Mix</h3>
             </article>
 
             <article class="sabor-card">
                 <div class="sabor-card__imagen">
-                    <img src="../images/sabores/palito-de-la-selva.png" alt="Helado Palito de la Selva">
+                    <img src="../assets/sabores/palito-de-la-selva.png" alt="Helado Palito de la Selva">
                 </div>
                 <h3>Palito de la Selva</h3>
             </article>
 
             <article class="sabor-card">
                 <div class="sabor-card__imagen">
-                    <img src="../images/sabores/pistaccio.png" alt="Helado de pistacho">
+                    <img src="../assets/sabores/pistaccio.png" alt="Helado de pistacho">
                 </div>
                 <h3>Pistaccio</h3>
             </article>
 
             <article class="sabor-card">
                 <div class="sabor-card__imagen">
-                    <img src="../images/sabores/rocklets.png" alt="Helado Rocklets">
+                    <img src="../assets/sabores/rocklets.png" alt="Helado Rocklets">
                 </div>
                 <h3>Rocklets</h3>
             </article>
 
             <article class="sabor-card">
                 <div class="sabor-card__imagen">
-                    <img src="../images/sabores/sambayon-almendras.png" alt="Helado de sambayón con almendras">
+                    <img src="../assets/sabores/sambayon-almendras.png" alt="Helado de sambayón con almendras">
                 </div>
                 <h3>Sambayón con Almendras</h3>
             </article>
 
             <article class="sabor-card">
                 <div class="sabor-card__imagen">
-                    <img src="../images/sabores/sambayon-super.png" alt="Helado de sambayón súper">
+                    <img src="../assets/sabores/sambayon-super.png" alt="Helado de sambayón súper">
                 </div>
                 <h3>Sambayón Súper</h3>
             </article>
 
             <article class="sabor-card">
                 <div class="sabor-card__imagen">
-                    <img src="../images/sabores/sambayon-triple.png" alt="Helado de sambayón triple">
+                    <img src="../assets/sabores/sambayon-triple.png" alt="Helado de sambayón triple">
                 </div>
                 <h3>Sambayón Triple</h3>
             </article>
 
             <article class="sabor-card">
                 <div class="sabor-card__imagen">
-                    <img src="../images/sabores/serenito-vainilla.png" alt="Helado Serenito de vainilla">
+                    <img src="../assets/sabores/serenito-vainilla.png" alt="Helado Serenito de vainilla">
                 </div>
                 <h3>Serenito de Vainilla</h3>
             </article>
 
             <article class="sabor-card">
                 <div class="sabor-card__imagen">
-                    <img src="../images/sabores/tiramisu-italiano.png" alt="Helado de tiramisú italiano">
+                    <img src="../assets/sabores/tiramisu-italiano.png" alt="Helado de tiramisú italiano">
                 </div>
                 <h3>Tiramisú Italiano</h3>
             </article>
@@ -718,37 +733,37 @@
 
         <div class="sabores-grid">
 
-            <article class="sabor-card"><div class="sabor-card__imagen"><img src="../images/sabores/chocolate-amargo.png" alt="Helado de chocolate amargo"></div><h3>Amargo</h3></article>
+            <article class="sabor-card"><div class="sabor-card__imagen"><img src="../assets/sabores/chocolate-amargo.png" alt="Helado de chocolate amargo"></div><h3>Amargo</h3></article>
 
-            <article class="sabor-card"><div class="sabor-card__imagen"><img src="../images/sabores/bariloche.png" alt="Helado Bariloche"></div><h3>Bariloche</h3></article>
+            <article class="sabor-card"><div class="sabor-card__imagen"><img src="../assets/sabores/bariloche.png" alt="Helado Bariloche"></div><h3>Bariloche</h3></article>
 
-            <article class="sabor-card"><div class="sabor-card__imagen"><img src="../images/sabores/chocolate-blanco.png" alt="Helado de chocolate blanco"></div><h3>Blanco</h3></article>
+            <article class="sabor-card"><div class="sabor-card__imagen"><img src="../assets/sabores/chocolate-blanco.png" alt="Helado de chocolate blanco"></div><h3>Blanco</h3></article>
 
-            <article class="sabor-card"><div class="sabor-card__imagen"><img src="../images/sabores/block.png" alt="Helado Block"></div><h3>Block</h3></article>
+            <article class="sabor-card"><div class="sabor-card__imagen"><img src="../assets/sabores/block.png" alt="Helado Block"></div><h3>Block</h3></article>
 
-            <article class="sabor-card"><div class="sabor-card__imagen"><img src="../images/sabores/cadbury-yogurt-frutilla.png" alt="Helado Cadbury yogurt frutilla"></div><h3>Cadbury Yogurt Frutilla</h3></article>
+            <article class="sabor-card"><div class="sabor-card__imagen"><img src="../assets/sabores/cadbury-yogurt-frutilla.png" alt="Helado Cadbury yogurt frutilla"></div><h3>Cadbury Yogurt Frutilla</h3></article>
 
-            <article class="sabor-card"><div class="sabor-card__imagen"><img src="../images/sabores/chocolate-clasico.png" alt="Helado de chocolate clásico"></div><h3>Clásico</h3></article>
+            <article class="sabor-card"><div class="sabor-card__imagen"><img src="../assets/sabores/chocolate-clasico.png" alt="Helado de chocolate clásico"></div><h3>Clásico</h3></article>
 
-            <article class="sabor-card"><div class="sabor-card__imagen"><img src="../images/sabores/chocolate-almendras.png" alt="Helado de chocolate con almendras"></div><h3>Con Almendras</h3></article>
+            <article class="sabor-card"><div class="sabor-card__imagen"><img src="../assets/sabores/chocolate-almendras.png" alt="Helado de chocolate con almendras"></div><h3>Con Almendras</h3></article>
 
-            <article class="sabor-card"><div class="sabor-card__imagen"><img src="../images/sabores/dos-corazones.png" alt="Helado Dos Corazones"></div><h3>Dos Corazones</h3></article>
+            <article class="sabor-card"><div class="sabor-card__imagen"><img src="../assets/sabores/dos-corazones.png" alt="Helado Dos Corazones"></div><h3>Dos Corazones</h3></article>
 
-            <article class="sabor-card"><div class="sabor-card__imagen"><img src="../images/sabores/dubai.png" alt="Helado Dubai"></div><h3>Dubai</h3></article>
+            <article class="sabor-card"><div class="sabor-card__imagen"><img src="../assets/sabores/dubai.png" alt="Helado Dubai"></div><h3>Dubai</h3></article>
 
-            <article class="sabor-card"><div class="sabor-card__imagen"><img src="../images/sabores/dubai-blanco.png" alt="Helado Dubai blanco"></div><h3>Dubai Blanco</h3></article>
+            <article class="sabor-card"><div class="sabor-card__imagen"><img src="../assets/sabores/dubai-blanco.png" alt="Helado Dubai blanco"></div><h3>Dubai Blanco</h3></article>
 
-            <article class="sabor-card"><div class="sabor-card__imagen"><img src="../images/sabores/ferrero-rocher.png" alt="Helado Ferrero Rocher"></div><h3>Ferrero Rocher</h3></article>
+            <article class="sabor-card"><div class="sabor-card__imagen"><img src="../assets/sabores/ferrero-rocher.png" alt="Helado Ferrero Rocher"></div><h3>Ferrero Rocher</h3></article>
 
-            <article class="sabor-card"><div class="sabor-card__imagen"><img src="../images/sabores/kinder.png" alt="Helado Kinder"></div><h3>Kinder</h3></article>
+            <article class="sabor-card"><div class="sabor-card__imagen"><img src="../assets/sabores/kinder.png" alt="Helado Kinder"></div><h3>Kinder</h3></article>
 
-            <article class="sabor-card"><div class="sabor-card__imagen"><img src="../images/sabores/marroc.png" alt="Helado Marroc"></div><h3>Marroc</h3></article>
+            <article class="sabor-card"><div class="sabor-card__imagen"><img src="../assets/sabores/marroc.png" alt="Helado Marroc"></div><h3>Marroc</h3></article>
 
-            <article class="sabor-card"><div class="sabor-card__imagen"><img src="../images/sabores/nutella.png" alt="Helado de Nutella"></div><h3>Nutella</h3></article>
+            <article class="sabor-card"><div class="sabor-card__imagen"><img src="../assets/sabores/nutella.png" alt="Helado de Nutella"></div><h3>Nutella</h3></article>
 
-            <article class="sabor-card"><div class="sabor-card__imagen"><img src="../images/sabores/tita.png" alt="Helado Tita"></div><h3>Tita</h3></article>
+            <article class="sabor-card"><div class="sabor-card__imagen"><img src="../assets/sabores/tita.png" alt="Helado Tita"></div><h3>Tita</h3></article>
 
-            <article class="sabor-card"><div class="sabor-card__imagen"><img src="../images/sabores/tofi.png" alt="Helado Tofi"></div><h3>Tofi</h3></article>
+            <article class="sabor-card"><div class="sabor-card__imagen"><img src="../assets/sabores/tofi.png" alt="Helado Tofi"></div><h3>Tofi</h3></article>
 
         </div>
 
@@ -784,27 +799,27 @@
 
         <div class="sabores-grid">
 
-            <article class="sabor-card"><div class="sabor-card__imagen"><img src="../images/sabores/almendrado.png" alt="Helado almendrado"></div><h3>Almendrado</h3></article>
+            <article class="sabor-card"><div class="sabor-card__imagen"><img src="../assets/sabores/almendrado.png" alt="Helado almendrado"></div><h3>Almendrado</h3></article>
 
-            <article class="sabor-card"><div class="sabor-card__imagen"><img src="../images/sabores/americana-crema.png" alt="Helado de americana"></div><h3>Americana</h3></article>
+            <article class="sabor-card"><div class="sabor-card__imagen"><img src="../assets/sabores/americana-crema.png" alt="Helado de americana"></div><h3>Americana</h3></article>
 
-            <article class="sabor-card"><div class="sabor-card__imagen"><img src="../images/sabores/baileys.png" alt="Helado de Baileys"></div><h3>Baileys</h3></article>
+            <article class="sabor-card"><div class="sabor-card__imagen"><img src="../assets/sabores/baileys.png" alt="Helado de Baileys"></div><h3>Baileys</h3></article>
 
-            <article class="sabor-card"><div class="sabor-card__imagen"><img src="../images/sabores/tres-estrellas.png" alt="Helado Tres Estrellas"></div><h3>Tres Estrellas</h3></article>
+            <article class="sabor-card"><div class="sabor-card__imagen"><img src="../assets/sabores/tres-estrellas.png" alt="Helado Tres Estrellas"></div><h3>Tres Estrellas</h3></article>
 
-            <article class="sabor-card"><div class="sabor-card__imagen"><img src="../images/sabores/chesse-cake-frutos-rojos.png" alt="Helado de cheesecake con frutos rojos"></div><h3>Cheesecake con Frutos Rojos</h3></article>
+            <article class="sabor-card"><div class="sabor-card__imagen"><img src="../assets/sabores/chesse-cake-frutos-rojos.png" alt="Helado de cheesecake con frutos rojos"></div><h3>Cheesecake con Frutos Rojos</h3></article>
 
-            <article class="sabor-card"><div class="sabor-card__imagen"><img src="../images/sabores/mascarpone-frutos-rojos.png" alt="Helado de mascarpone con frutos rojos"></div><h3>Mascarpone con Frutos Rojos</h3></article>
+            <article class="sabor-card"><div class="sabor-card__imagen"><img src="../assets/sabores/mascarpone-frutos-rojos.png" alt="Helado de mascarpone con frutos rojos"></div><h3>Mascarpone con Frutos Rojos</h3></article>
 
-            <article class="sabor-card"><div class="sabor-card__imagen"><img src="../images/sabores/menta-granizada.png" alt="Helado de menta granizada"></div><h3>Menta Granizada</h3></article>
+            <article class="sabor-card"><div class="sabor-card__imagen"><img src="../assets/sabores/menta-granizada.png" alt="Helado de menta granizada"></div><h3>Menta Granizada</h3></article>
 
-            <article class="sabor-card"><div class="sabor-card__imagen"><img src="../images/sabores/oreo-crema.png" alt="Helado de Oreo a la crema"></div><h3>Oreo a la Crema</h3></article>
+            <article class="sabor-card"><div class="sabor-card__imagen"><img src="../assets/sabores/oreo-crema.png" alt="Helado de Oreo a la crema"></div><h3>Oreo a la Crema</h3></article>
 
-            <article class="sabor-card"><div class="sabor-card__imagen"><img src="../images/sabores/rusa.png" alt="Helado Rusa"></div><h3>Rusa</h3></article>
+            <article class="sabor-card"><div class="sabor-card__imagen"><img src="../assets/sabores/rusa.png" alt="Helado Rusa"></div><h3>Rusa</h3></article>
 
-            <article class="sabor-card"><div class="sabor-card__imagen"><img src="../images/sabores/tramontana.png" alt="Helado Tramontana"></div><h3>Tramontana</h3></article>
+            <article class="sabor-card"><div class="sabor-card__imagen"><img src="../assets/sabores/tramontana.png" alt="Helado Tramontana"></div><h3>Tramontana</h3></article>
 
-            <article class="sabor-card"><div class="sabor-card__imagen"><img src="../images/sabores/vainilla.png" alt="Helado de vainilla"></div><h3>Vainilla</h3></article>
+            <article class="sabor-card"><div class="sabor-card__imagen"><img src="../assets/sabores/vainilla.png" alt="Helado de vainilla"></div><h3>Vainilla</h3></article>
 
         </div>
 
@@ -865,7 +880,7 @@
 
                 <img
                     class="footer__logo"
-                    src="../images/logo-giallo-heladeria.png"
+                    src="../assets/logo-giallo-heladeria.png"
                     alt="Giallo Heladería Gourmet">
 
                 <p class="footer__texto">
@@ -950,7 +965,12 @@
         </div>
 
     </footer>
-
+<script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script>AOS.init();</script>
 </body>
 
 </html>

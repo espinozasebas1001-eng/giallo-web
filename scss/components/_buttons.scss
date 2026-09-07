@@ -1,7 +1,12 @@
 @use "../utilities/variables" as *;
 @use "../utilities/mixins" as *;
 
-.btn {
+
+// ==============================
+// BASE DE BOTONES
+// ==============================
+
+%btn-base {
     display: inline-block;
 
     padding: $espaciado-pequeno $espaciado-medio;
@@ -25,10 +30,21 @@
 
 
 // ==============================
+// BOTÓN GENERAL
+// ==============================
+
+.btn {
+    @extend %btn-base;
+}
+
+
+// ==============================
 // BOTÓN PRIMARIO
 // ==============================
 
 .btn--primario {
+    @extend %btn-base;
+
     background-color: $color-secundario;
     color: $color-blanco;
     border-color: $color-secundario;
@@ -54,6 +70,8 @@
 // ==============================
 
 .btn--secundario {
+    @extend %btn-base;
+
     background-color: transparent;
     color: $color-primario;
     border-color: $color-primario;
@@ -77,7 +95,9 @@
 
 @include responsive(tablet) {
 
-    .btn {
+    .btn,
+    .btn--primario,
+    .btn--secundario {
         padding: $espaciado-pequeno $espaciado-grande;
     }
 
